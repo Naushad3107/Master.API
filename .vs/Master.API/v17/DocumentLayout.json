@@ -1,0 +1,489 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\dtos\\userdtos\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\dtos\\userdtos\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\interface\\iuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\interface\\iuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\service\\userroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\service\\userroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\mapper\\mappingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\mapper\\mappingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\masters.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\masters.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\masters.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\masters.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\dtos\\userroledtos\\fetchuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\dtos\\userroledtos\\fetchuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\dtos\\userroledtos\\adduserroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\dtos\\userroledtos\\adduserroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\dtos\\userdtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\dtos\\userdtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\dtos\\logindtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\dtos\\logindtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\interface\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\interface\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.domain\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D6541-563B-4C4C-81B7-06491D84F7DF}|Masters.Domain\\Masters.Domain.csproj|solutionrelative:masters.domain\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.application\\interface\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DCE935-D7D8-434B-AB0E-8964707246AD}|Masters.Application\\Masters.Application.csproj|solutionrelative:masters.application\\interface\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\master.api\\master.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1084D713-49E3-480B-A548-ECB537A9E1CC}|Master.API\\Master.API.csproj|solutionrelative:master.api\\master.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|c:\\users\\irfan quadri\\source\\repos\\master.api\\masters.infrasructure\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{820945F7-6E5D-455D-94CC-0D82155B4F7A}|Masters.Infrasructure\\Masters.Infrastructure.csproj|solutionrelative:masters.infrasructure\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 420,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IUserRole.cs",
+              "RelativeDocumentMoniker": "Masters.Application\\Interface\\IUserRole.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IUserRole.cs",
+              "RelativeToolTip": "Masters.Application\\Interface\\IUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:40:37.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Program.cs",
+              "RelativeDocumentMoniker": "Master.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Program.cs",
+              "RelativeToolTip": "Master.API\\Program.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:41:55.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Masters.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Masters.Application.csproj",
+              "RelativeDocumentMoniker": "Masters.Application\\Masters.Application.csproj",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Masters.Application.csproj",
+              "RelativeToolTip": "Masters.Application\\Masters.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T12:45:37.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Masters.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Masters.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Masters.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Masters.Infrastructure.csproj",
+              "RelativeToolTip": "Masters.Infrasructure\\Masters.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T11:54:09.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Service\\UserService.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\UserService.cs",
+              "RelativeToolTip": "Masters.Infrasructure\\Service\\UserService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:01:31.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserDTOs\\AddUserDTO.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\DTOs\\UserDTOs\\AddUserDTO.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserDTOs\\AddUserDTO.cs",
+              "RelativeToolTip": "Masters.Domain\\DTOs\\UserDTOs\\AddUserDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:21:21.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\UserRoleService.cs",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Service\\UserRoleService.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\UserRoleService.cs",
+              "RelativeToolTip": "Masters.Infrasructure\\Service\\UserRoleService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAC0AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:24:12.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MappingData.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Mapper\\MappingData.cs",
+              "RelativeDocumentMoniker": "Masters.Application\\Mapper\\MappingData.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Mapper\\MappingData.cs",
+              "RelativeToolTip": "Masters.Application\\Mapper\\MappingData.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:47:55.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRoleController.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\UserRoleController.cs",
+              "RelativeDocumentMoniker": "Master.API\\Controllers\\UserRoleController.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\UserRoleController.cs",
+              "RelativeToolTip": "Master.API\\Controllers\\UserRoleController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:54:03.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FetchUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserRoleDTOs\\FetchUserRole.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\DTOs\\UserRoleDTOs\\FetchUserRole.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserRoleDTOs\\FetchUserRole.cs",
+              "RelativeToolTip": "Masters.Domain\\DTOs\\UserRoleDTOs\\FetchUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:42:44.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddUserRoleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserRoleDTOs\\AddUserRoleDTO.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\DTOs\\UserRoleDTOs\\AddUserRoleDTO.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserRoleDTOs\\AddUserRoleDTO.cs",
+              "RelativeToolTip": "Masters.Domain\\DTOs\\UserRoleDTOs\\AddUserRoleDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:41:54.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateUserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "RelativeToolTip": "Masters.Domain\\DTOs\\UserDTOs\\UpdateUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:22:20.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Master.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Master.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:28:26.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Masters.Infrasructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:54:36.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IUser.cs",
+              "RelativeDocumentMoniker": "Masters.Application\\Interface\\IUser.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IUser.cs",
+              "RelativeToolTip": "Masters.Application\\Interface\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:00:39.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Master.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Master.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:00:44.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\TokenService.cs",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Service\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\TokenService.cs",
+              "RelativeToolTip": "Masters.Infrasructure\\Service\\TokenService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:50:37.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Masters.Infrasructure\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Infrasructure\\Service\\AuthService.cs",
+              "RelativeToolTip": "Masters.Infrasructure\\Service\\AuthService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:47:23.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IToken.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IToken.cs",
+              "RelativeDocumentMoniker": "Masters.Application\\Interface\\IToken.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IToken.cs",
+              "RelativeToolTip": "Masters.Application\\Interface\\IToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:49:43.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\Users.cs",
+              "RelativeToolTip": "Masters.Domain\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:52:31.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\Roles.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\Models\\Roles.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\Roles.cs",
+              "RelativeToolTip": "Masters.Domain\\Models\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:54:23.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\LoginDTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\DTOs\\LoginDTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\DTOs\\LoginDTOs\\LoginDTO.cs",
+              "RelativeToolTip": "Masters.Domain\\DTOs\\LoginDTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:06:45.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\UserRoles.cs",
+              "RelativeDocumentMoniker": "Masters.Domain\\Models\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Domain\\Models\\UserRoles.cs",
+              "RelativeToolTip": "Masters.Domain\\Models\\UserRoles.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvwsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:53:20.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAuth.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IAuth.cs",
+              "RelativeDocumentMoniker": "Masters.Application\\Interface\\IAuth.cs",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Masters.Application\\Interface\\IAuth.cs",
+              "RelativeToolTip": "Masters.Application\\Interface\\IAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:46:21.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Master.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\appsettings.json",
+              "RelativeToolTip": "Master.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T11:34:53.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Master.API.http",
+              "DocumentMoniker": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Master.API.http",
+              "RelativeDocumentMoniker": "Master.API\\Master.API.http",
+              "ToolTip": "C:\\Users\\Irfan Quadri\\source\\repos\\Master.API\\Master.API\\Master.API.http",
+              "RelativeToolTip": "Master.API\\Master.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-18T11:27:31.568Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 154,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.deps.json
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.runtimeconfig.json
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.dll
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.pdb
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.csproj.AssemblyReference.cache
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.AssemblyInfoInputs.cache
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.AssemblyInfo.cs
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.dll
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\refint\Masters.Domain.dll
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.pdb
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.genruntimeconfig.cache
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\ref\Masters.Domain.dll
+C:\Users\Irfan Quadri\source\repos\Master.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.sourcelink.json
